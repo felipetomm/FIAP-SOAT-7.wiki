@@ -23,9 +23,9 @@ Após instalado, basta entrar no diretório principal do projeto e executar o sc
 
 Após executado, você verá em seu terminal um endereço HTTP. Este é o endereço para acesso à API. Ao abrir este endereço, uma mensagem já será exibida. Após isso, você já pode acessar o swagger adicionando o caminho `/swagger` ao final deste endereço.
 
-### Entregável 3
+### Entregável 3  
 Uma collection do Postman está disponibilizada no diretório: [postman](https://github.com/felipetomm/FIAP-SOAT-7/tree/main/postman)
 
-### Entregável 4
+### Entregável 4  
 Vídeo de demonstração da aplicação:
--
+- https://youtu.be/5YBPAYW87Iw
